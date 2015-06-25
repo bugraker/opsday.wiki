@@ -1,17 +1,17 @@
-Welcome to the opsday wiki!
+**# Welcome to the OPSDAY wiki!**
 
-Example captures:
+**## Example captures:**
 
-OPS DAY Display
+### OPS DAY Display
 
 ![](https://raw.githubusercontent.com/bugraker/opsday/master/resources/assets/images/opsday.png)
 ***
 
-Count Display
+### Count Display
 
 ![](https://raw.githubusercontent.com/bugraker/opsday/master/resources/assets/images/countdown_2_christmas.png)
 
 ***
-Config Page
+### Config Page
 
 ![](https://raw.githubusercontent.com/bugraker/opsday/master/resources/assets/images/config.png)
