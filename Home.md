@@ -10,7 +10,7 @@ OPS DAY Display
 
 Count Display
 https://github.com/bugraker/opsday/master/resources/assets/images/countdown_2_christmas.png?raw=true
-
+![](opsday/resources/assets/images/config.png)
 
 ***
 Config Page
