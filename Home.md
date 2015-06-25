@@ -8,8 +8,10 @@ OPS DAY Display
 ***
 
 Count Display
+
 ![](https://raw.githubusercontent.com/bugraker/opsday/master/resources/assets/images/countdown_2_christmas.png)
 
 ***
 Config Page
+
 ![](https://raw.githubusercontent.com/bugraker/opsday/master/resources/assets/images/config.png)
